@@ -41,7 +41,8 @@ st.markdown(
       #MainMenu, header, footer {visibility: hidden;}
       .block-container {padding: 0 !important; max-width: 100% !important;}
       .stApp {background: #07081a;}
-      iframe {border: none;}
+      iframe {border: none; width: 100% !important; height: 100vh !important; height: 100dvh !important;}
+      [data-testid="stVerticalBlock"] {gap: 0 !important;}
     </style>
     """,
     unsafe_allow_html=True,
@@ -155,6 +156,9 @@ PAGE = r"""
   @keyframes blink { 50%{opacity:0} }
   #sign { margin-top:18px; font-size:30px; color:#ffcfe6; opacity:0; transition:opacity 1.6s; }
   #sign.show { opacity:1; }
+  #s-final { justify-content:flex-start; overflow-y:auto; padding:28px 16px 48px; }
+  #finalwrap { margin:auto 0; }
+  @media (max-width:480px){ .line { font-size:16px; line-height:1.5; } }
 
   /* ---------------- music ---------------- */
   #music { position:absolute; top:12px; right:12px; z-index:20; display:none; font-size:13px; padding:7px 14px; margin:0; }
@@ -450,6 +454,9 @@ $('send-wish').addEventListener('click', async () => {
 /* ---------- scene 4: finale ---------- */
 async function finale(){
   show('s-final'); confetti(90); setInterval(heart, 650);
+  let follow = true;
+  ['wheel','touchstart','pointerdown'].forEach(ev => $('s-final').addEventListener(ev, () => { follow = false; }, {passive:true}));
+  setInterval(() => { if (follow) $('s-final').scrollTop = $('s-final').scrollHeight; }, 300);
   const t = $('bigtitle'); t.textContent = 'Happy birthday, ' + NAME; await sleep(60); t.classList.add('show'); await sleep(2400);
   for (const m of FINAL){ const d = document.createElement('div'); d.className = 'line'; $('lines').appendChild(d); await type(d, m); await sleep(900); }
   $('sign').textContent = '\u2014 ' + FROM; $('sign').classList.add('show'); await sleep(1500);
