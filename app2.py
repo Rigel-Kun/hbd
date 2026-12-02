@@ -23,7 +23,7 @@ FINAL_MESSAGES = [
     "No pressure to reply. I just wanted you to have something nice for your birthday.",
     "Oh, and regarding my jokes sa server, like makulit ka, that's why we called, I actually valued our time together, and I enjoyed every moment of it.",
     "I just made those jokes to hide the fact that I'm still not fine and what we had ended.",
-    "Oh, and regarding me, I guess you say na I got cold?? I was just affected nung sinabi mo na yung relationship natin is not like katulad senyo ni Jela? I forgot the spelling, but I was hurt, and I felt like I was not enough for you, and you were right naman, wala naman tayo e. I was actually planning to court you on your birthday, but heyyy, happy birthday, I guess...",
+    "Oh, and regarding me, I guess you say na I got cold?? I was just affected nung sinabi mo na yung relationship natin is not like katulad senyo ni Jela? I forgot the spelling, but I was hurt, and I felt like I was not enough for you, and you were right naman, wala naman tayo e. I was actually planning to court you on your birthday, but heyyy, happy birthday, I guess... and yes i do miss you alot, everytime.",
     "This would be my last gift to you. I just want you to be happy, and even though it hurts, I won't bother you anymore cuz I'm sure you are annoyed at me na. I hope you have a great birthday, my baby love, and I hope you find someone who will love you more than I do and will treat you better than I did. I love you, Ally. Happy birthday.",
 ]
 
